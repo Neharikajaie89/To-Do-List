@@ -18,7 +18,8 @@ Live Demo: https://your-demo-link.com
 
 ## 📸 Screenshot
 
-![Todo List Screenshot](screenshot.png)
+![Uploading image.png…]()
+
 
 ## 🛠️ Technologies Used
 
