@@ -1,4 +1,4 @@
-# 📝 Todo List
+# 📝 To-Do List
 
 A simple and responsive Todo List application that helps users organize daily tasks efficiently. Users can add, edit, complete, and delete tasks with an intuitive interface.
 
